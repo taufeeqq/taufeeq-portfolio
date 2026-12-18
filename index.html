@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taufeeq Ansari | Java Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Taufeeq Ansari — Computer Engineering graduate and Java Full Stack Developer specializing in Spring Boot, Hibernate, REST APIs, and PostgreSQL." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-container">
+      <a href="#home" class="brand-logo" aria-label="Taufeeq Ansari Home">
+        <span class="brand-monogram">TA</span>
+        <span class="brand-text">
+          <strong>Taufeeq Ansari</strong>
+          <small>Java Full Stack Developer</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#resume" class="nav-link">Resume</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" download="Taufeeq_Ansari_Resume.pdf" class="btn btn-outline btn-sm">
+          <span>Download CV</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <div class="mobile-nav-inner">
+        <a href="#home" class="mobile-link">Home</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#skills" class="mobile-link">Skills</a>
+        <a href="#projects" class="mobile-link">Projects</a>
+        <a href="#resume" class="mobile-link">Resume</a>
+        <a href="#contact" class="mobile-link">Contact</a>
+        <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" download="Taufeeq_Ansari_Resume.pdf" class="btn btn-gold mobile-cta">Download Resume</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with Hotel Walking Video Background -->
+    <section id="home" class="hero-section">
+      <div class="hero-media">
+        <video
+          id="heroVideo"
+          class="hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="auto"
+          poster="video_frames_30fps/frame_000001.jpg"
+        >
+          <source src="Man_walking_in_hotel_lobby_69feb0b4.mp4" type="video/mp4" />
+        </video>
+        <div class="hero-overlay-vignette" aria-hidden="true"></div>
+        <div class="hero-overlay-gradient" aria-hidden="true"></div>
+      </div>
+
+      <!-- Subtle left/right balance badges (visible on wide screens, keeps center walking figure unobstructed) -->
+      <div class="hero-side-meta hero-side-left" aria-hidden="true">
+        <span class="meta-label">Location</span>
+        <span class="meta-value">Mumbai, India</span>
+      </div>
+      <div class="hero-side-meta hero-side-right" aria-hidden="true">
+        <span class="meta-label">Core Stack</span>
+        <span class="meta-value">Java • Spring Boot • SQL</span>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-lockup">
+          <div class="hero-eyebrow">
+            <span class="pulse-dot"></span>
+            <span>Computer Engineering Graduate &bull; Java Full Stack Developer</span>
+          </div>
+
+          <h1 class="hero-title">
+            Taufeeq <span class="gold-accent">Ansari</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Architecting reliable backend systems, secure RESTful APIs, and scalable database-driven web applications with Java, Spring Boot, Hibernate, and PostgreSQL.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#projects" class="btn btn-gold">
+              <span>Explore Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <a href="#resume" class="btn btn-glass">
+              <span>View Resume</span>
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <span>Get in Touch</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+        <span class="scroll-text">Scroll</span>
+        <span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / Profile</span>
+          <h2 class="section-title">Engineering Discipline Meets <span class="gold-accent">Full Stack Craft</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-photo-column reveal">
+            <div class="portrait-frame">
+              <div class="portrait-glow" aria-hidden="true"></div>
+              <img
+                src="Taufeeq_Photo1.png"
+                alt="Portrait of Taufeeq Ansari, Java Full Stack Developer"
+                class="about-portrait"
+                loading="lazy"
+              />
+              <div class="portrait-caption">
+                <div>
+                  <span class="caption-name">Taufeeq Ansari</span>
+                  <span class="caption-role">B.E. Computer Engineering</span>
+                </div>
+                <span class="caption-badge">Mumbai</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-text-column reveal">
+            <p class="lead-paragraph">
+              I am an aspiring Software Developer and Computer Engineering graduate from Mumbai with strong fundamentals in Core Java and hands-on experience building full-stack enterprise web applications.
+            </p>
+            <p class="body-paragraph">
+              Through intensive Java Full Stack training at QSpider and multiple technical internships spanning Android development, AI/ML, and Cybersecurity, I have built a strong foundation in layered backend architecture, relational database design, RESTful services, manual testing, and clean frontend delivery.
+            </p>
+            <p class="body-paragraph">
+              My focus is writing maintainable, well-structured Java code—combining Spring Boot, Spring Data JPA, Hibernate, Spring Security, and PostgreSQL with responsive HTML, CSS, JavaScript, and React.js interfaces.
+            </p>
+
+            <div class="about-metrics">
+              <div class="metric-card">
+                <span class="metric-value">Java &amp; Spring</span>
+                <span class="metric-label">Primary Backend Ecosystem</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">4</span>
+                <span class="metric-label">Internships &amp; Training Programs</span>
+              </div>
+              <div class="metric-card">
+                <span class="metric-value">2026</span>
+                <span class="metric-label">B.E. Computer Engineering</span>
+              </div>
+            </div>
+
+            <div class="about-links">
+              <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.93c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.02 1.76 2.69 1.25 3.35.95.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.73.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/taufeeq-ansari" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="mailto:taufeeqahmadansari1998@gmail.com" class="social-pill">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>Email Me</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / Technical Arsenal</span>
+          <h2 class="section-title">Full Stack <span class="gold-accent">Capabilities</span></h2>
+          <p class="section-desc">
+            A balanced engineering toolkit anchored in Core Java, enterprise Spring architecture, relational databases, and modern web standards.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-icon">01</div>
+            <h3>Core Java</h3>
+            <p class="skill-summary">Object-oriented design, type-safe data structures, and concurrent execution patterns.</p>
+            <ul class="tag-list">
+              <li>Java 8</li>
+              <li>OOPs</li>
+              <li>Collections</li>
+              <li>Multithreading</li>
+              <li>Stream API</li>
+              <li>Lambda Expressions</li>
+              <li>Functional Interfaces</li>
+              <li>Exception Handling</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">02</div>
+            <h3>Advanced Java &amp; Backend</h3>
+            <p class="skill-summary">Enterprise server-side engineering, ORM persistence, and endpoint security.</p>
+            <ul class="tag-list">
+              <li>Spring Boot</li>
+              <li>Spring Framework</li>
+              <li>Spring MVC</li>
+              <li>Spring Data JPA</li>
+              <li>Spring Security</li>
+              <li>Hibernate / JPA</li>
+              <li>JDBC</li>
+              <li>Servlets &amp; JSP</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">03</div>
+            <h3>RESTful APIs &amp; Build</h3>
+            <p class="skill-summary">Clean API contracts, payload serialization, testing, and deployment workflows.</p>
+            <ul class="tag-list">
+              <li>REST API Design</li>
+              <li>HTTP Methods</li>
+              <li>JSON</li>
+              <li>Postman</li>
+              <li>Maven</li>
+              <li>Apache Tomcat</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">04</div>
+            <h3>Databases</h3>
+            <p class="skill-summary">Schema design, relational modeling, query optimization, and CRUD persistence.</p>
+            <ul class="tag-list">
+              <li>SQL</li>
+              <li>PostgreSQL</li>
+              <li>MySQL</li>
+              <li>Database Connectivity</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">05</div>
+            <h3>Frontend Technologies</h3>
+            <p class="skill-summary">Responsive layouts, React.js components, interactive client behavior, and clean UI integration.</p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>React.js</li>
+              <li>React Hooks</li>
+              <li>React Router</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-icon">06</div>
+            <h3>Tools, Testing &amp; Domains</h3>
+            <p class="skill-summary">Version control, manual testing workflows, and cross-disciplinary exposure across mobile, ML, and security.</p>
+            <ul class="tag-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Manual Testing</li>
+              <li>SDLC</li>
+              <li>STLC</li>
+              <li>API Testing</li>
+              <li>Android Development</li>
+              <li>Python / Django</li>
+              <li>AI &amp; ML Basics</li>
+              <li>Cybersecurity Basics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header projects-header reveal">
+          <div>
+            <span class="section-tag">03 / Selected Work</span>
+            <h2 class="section-title">Featured <span class="gold-accent">Projects</span></h2>
+          </div>
+          <div class="filter-tabs" role="tablist" aria-label="Filter projects by domain">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-btn" data-filter="java" role="tab" aria-selected="false">Java / Backend</button>
+            <button class="filter-btn" data-filter="ai" role="tab" aria-selected="false">AI &amp; ML</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card project-featured reveal" data-category="java">
+            <div class="project-top">
+              <span class="project-badge">Featured Backend Architecture</span>
+              <span class="project-index">01</span>
+            </div>
+            <h3>Ticket Booking System</h3>
+            <p class="project-lead">
+              A RESTful backend platform built with Java and Spring Boot to manage user accounts, authentication, and end-to-end ticket booking workflows.
+            </p>
+            <ul class="project-highlights">
+              <li>Implemented REST APIs for creating, retrieving, updating, and managing bookings via Spring Boot &amp; Spring Data JPA.</li>
+              <li>Structured with clean layered architecture (Controller, Service, Repository, Entity) for maintainability.</li>
+              <li>Integrated Hibernate/JPA with PostgreSQL persistence and Spring Security for endpoint authentication and authorization.</li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list">
+                <li>Java</li>
+                <li>Spring Boot</li>
+                <li>Spring Data JPA</li>
+                <li>Hibernate</li>
+                <li>PostgreSQL</li>
+                <li>Spring Security</li>
+                <li>REST API</li>
+              </ul>
+              <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>GitHub Profile</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge">NLP &amp; Web Application</span>
+              <span class="project-index">02</span>
+            </div>
+            <h3>Spam Detection using Text Clustering</h3>
+            <p class="project-lead">
+              A web-based intelligent classifier using Python, Django, Machine Learning, and NLP to identify spam versus legitimate messages.
+            </p>
+            <ul class="project-highlights">
+              <li>Built a complete text preprocessing pipeline including tokenization, stop-word removal, stemming, and lemmatization.</li>
+              <li>Extracted weighted features with TF-IDF and trained a Multinomial Naive Bayes model for accurate classification.</li>
+              <li>Delivered predictions through an interactive Django web interface backed by HTML, CSS, and JavaScript.</li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>Django</li>
+                <li>Scikit-learn</li>
+                <li>TF-IDF</li>
+                <li>Naive Bayes</li>
+                <li>Pandas &amp; NumPy</li>
+              </ul>
+              <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>GitHub Profile</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="ai">
+            <div class="project-top">
+              <span class="project-badge">Deep Learning &amp; Medical Imaging</span>
+              <span class="project-index">03</span>
+            </div>
+            <h3>Lung Cancer Detection Using CNN Technology</h3>
+            <p class="project-lead">
+              A deep learning diagnostic assistant designed to classify medical scan imagery as malignant or benign to support early detection workflows.
+            </p>
+            <ul class="project-highlights">
+              <li>Implemented Convolutional Neural Networks (CNNs) tailored for high-precision medical image classification.</li>
+              <li>Applied data augmentation techniques to strengthen model generalization across limited imaging datasets.</li>
+            </ul>
+            <div class="project-footer">
+              <ul class="tag-list">
+                <li>Python</li>
+                <li>CNN</li>
+                <li>Deep Learning</li>
+                <li>Data Augmentation</li>
+              </ul>
+              <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span>GitHub Profile</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section resume-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">04 / Credentials &amp; Experience</span>
+          <h2 class="section-title">Resume &amp; <span class="gold-accent">Background</span></h2>
+        </div>
+
+        <div class="resume-layout">
+          <!-- Left Column: Timeline -->
+          <div class="resume-timeline reveal">
+            <div class="timeline-group">
+              <h3 class="timeline-heading">Training &amp; Internships</h3>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jan 2026 – Present</span>
+                  <span class="timeline-loc">Thane, Mumbai</span>
+                </div>
+                <h4>Java Full Stack Development Training &amp; Internship — QSpider</h4>
+                <p>Hands-on training and practical experience in Core Java, OOPs, Collections, Exception Handling, Advanced Java, SQL, PostgreSQL, JDBC, Servlets, JSP, Hibernate, Spring Boot, HTML, CSS, JavaScript, REST APIs, Maven, Git, GitHub, and Apache Tomcat.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jan 2025 – Mar 2025</span>
+                  <span class="timeline-loc">AICTE Virtual</span>
+                </div>
+                <h4>AI / ML Virtual Internship</h4>
+                <p>Foundational experience in data preprocessing and machine learning model evaluation.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jul 2024 – Sep 2024</span>
+                  <span class="timeline-loc">AICTE Virtual</span>
+                </div>
+                <h4>Cybersecurity Virtual Internship</h4>
+                <p>Practical training in identifying and mitigating security threats.</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jun 2023 – Jul 2023</span>
+                  <span class="timeline-loc">1-Month Internship</span>
+                </div>
+                <h4>Android Development Intern — Mindscripts</h4>
+                <p>Maintained, updated, and contributed to Android application builds for technical instruments.</p>
+              </div>
+            </div>
+
+            <div class="timeline-group">
+              <h3 class="timeline-heading">Education &amp; Certification</h3>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jul 2021 – Jun 2026</span>
+                  <span class="timeline-loc">Asangaon, Maharashtra</span>
+                </div>
+                <h4>B.E. in Computer Engineering</h4>
+                <p>Shivajirao S. Jondhle College of Engineering &amp; Technology &bull; CGPA: 6.23 / 10</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Aug 2020 – Oct 2021</span>
+                  <span class="timeline-loc">Ulhasnagar, Maharashtra</span>
+                </div>
+                <h4>Higher Secondary Education</h4>
+                <p>R.K.T College &bull; Percentage: 79.00%</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Jun 2018 – Mar 2019</span>
+                  <span class="timeline-loc">Ulhasnagar, Maharashtra</span>
+                </div>
+                <h4>Secondary Education</h4>
+                <p>P.M.T High School &bull; Percentage: 54.20%</p>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-meta">
+                  <span class="timeline-date">Certification</span>
+                  <span class="timeline-loc">QSpider</span>
+                </div>
+                <h4>SQL Certificate</h4>
+                <p>Verified SQL certification from QSpider covering relational database querying and SQL fundamentals. <a href="https://drive.google.com/file/d/19t1BWvrA5ecoto0nuKNBNOV_r6fMk48b/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="project-link">View Certificate</a></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Live Embedded Resume PDF Card -->
+          <div class="resume-pdf-panel reveal">
+            <div class="pdf-toolbar">
+              <div class="pdf-file-info">
+                <span class="pdf-badge">PDF</span>
+                <div>
+                  <strong>Taufeeq_BE_Final_Edited_Resume_v1.pdf</strong>
+                  <small>Official Curriculum Vitae</small>
+                </div>
+              </div>
+              <div class="pdf-actions">
+                <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">Open</a>
+                <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" download="Taufeeq_Ansari_Resume.pdf" class="btn btn-gold btn-sm">Download</a>
+              </div>
+            </div>
+
+            <div class="pdf-viewer-frame">
+              <object
+                data="Taufeeq_BE_Final_Edited_Resume_v1.pdf#view=FitH"
+                type="application/pdf"
+                class="pdf-object"
+                aria-label="Taufeeq Ansari Resume PDF Preview"
+              >
+                <iframe
+                  src="Taufeeq_BE_Final_Edited_Resume_v1.pdf#view=FitH"
+                  class="pdf-object"
+                  title="Taufeeq Ansari Resume PDF Preview"
+                >
+                  <div class="pdf-fallback">
+                    <p>Inline PDF preview is unavailable in this browser view.</p>
+                    <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-gold">Open Resume PDF</a>
+                  </div>
+                </iframe>
+              </object>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">05 / Connect</span>
+          <h2 class="section-title">Let’s Build Something <span class="gold-accent">Enduring</span></h2>
+          <p class="section-desc">
+            Open to Java Full Stack Developer roles, backend engineering opportunities, and collaborative software projects.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-panel reveal">
+            <div class="contact-card">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a href="mailto:taufeeqahmadansari1998@gmail.com" class="contact-link">taufeeqahmadansari1998@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="taufeeqahmadansari1998@gmail.com" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">Phone</span>
+              <div class="contact-value-row">
+                <a href="tel:+918788329177" class="contact-link">+91 87883 29177</a>
+                <button type="button" class="copy-btn" data-copy="+918788329177" aria-label="Copy phone number">Copy</button>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-label">Location</span>
+              <p class="contact-static">Mumbai, Maharashtra, India</p>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/taufeeq-ansari" target="_blank" rel="noopener noreferrer" class="btn btn-outline">LinkedIn Profile</a>
+              <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GitHub Profile</a>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input type="text" id="senderName" name="name" placeholder="Recruiter or Collaborator Name" required />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail">Email Address</label>
+                <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Java Full Stack Developer Opportunity" required />
+            </div>
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="5" placeholder="Share role details, project scope, or interview schedule..." required></textarea>
+            </div>
+            <div class="form-actions">
+              <button type="submit" class="btn btn-gold">
+                <span>Send via Email Client</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </button>
+              <span class="form-status" id="formStatus" role="status" aria-live="polite"></span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Taufeeq Ansari. Built with precision.</p>
+      <div class="footer-links">
+        <a href="#home">Top</a>
+        <a href="Taufeeq_BE_Final_Edited_Resume_v1.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="https://github.com/taufeeqq" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/taufeeq-ansari" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
